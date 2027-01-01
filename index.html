@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="2k27loading!.">
+    <meta name="author" content="digitalDynamic">
+    <meta name="theme-color" content="#000000">
+    <title>Welcome to 2027</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="format.css">
+</head>
+<body>
+    <!-- PHASE 1: INTRO + NAME -->
+    <section id="phase1" class="phase active">
+        <div class="characters">
+            <div class="sticker">
+                <img src="girl.png" alt="Thinking girl">
+            </div>
+            <div class="thought">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <div class="cloud">
+                <div>
+                    <p id="cloudText">Heyyy! ఒక్క నిమిషం...</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="inputt show" id="nameArea">
+            <label for="visitorName">What's your name?</label>
+            <input
+                type="text"
+                id="visitorName"
+                placeholder="Your name please...">
+            <button id="continueBtn">Continue</button>
+        </div>
+    </section>
+    <!-- PHASE 2: READY? -->
+    <section id="phase2" class="phase">
+
+        <div class="characters">
+
+            <div class="sticker">
+                <img src="girl.png" alt="Thinking girl">
+            </div>
+
+            <div class="thought">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+
+            <div class="cloud">
+                <div>
+                    <p id="questionText"></p>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="response-buttons" id="responseButtons">
+
+            <button id="yesBtn">Of course!</button>
+
+            <button id="noBtn">అబ్బా తప్పదా?</button>
+
+        </div>
+
+        <div class="response-buttons" id="letsGoArea">
+            <button id="letsGoBtn">Let's go</button>
+        </div>
+
+    </section>
+
+<!-- wishes -->
+    <section id="phase3" class="phase celebration">
+
+        <div id="particles"></div>
+
+        <div class="celebration-content">
+
+            <p class="welcome-text">Welcome to 2027</p>
+
+            <h1>
+                Happy<br>
+                <span>New Year</span>
+            </h1>
+
+            <p class="visitor-wish" id="visitorWish"></p>
+
+        </div>
+
+        <div class="scroll-hint" id="scrollHint">
+            <span>Scroll to continue</span>
+            <span class="scroll-line"></span>
+        </div>
+
+    </section>
+
+
+<!-- msg -->
+    <section id="phase4" class="real-talk">
+
+        
+<div class="real-talk-card">
+    <h2>Real Talk.</h2>
+    <p>
+        Manam chala anukuntam bro...
+        ee year idi cheyyali, adi achieve cheyyali,
+        enno resolutions teesukovali ani.
+    </p>
+    <p>
+        Kaani past lo jarigina bad experiences
+        malli repeat avvakunda chusukunna,
+        adhi kuda oka resolution eh kadha?
+        Prathi experience manaki edho okati nerpisthundhi.
+    </p>
+    <p>
+        So, life ni too serious ga teesukokunda,
+        new experiences ni welcome cheddham.
+        Chinna chinna happy moments ni enjoy cheddham.
+    </p>
+    <h3>
+        No pressure. No rush.<br>
+        Just enjoy the present moment.
+    </h3>
+        <span class="final-wish">Happy 2027!</span>
+    </div>
+
+    </section>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
